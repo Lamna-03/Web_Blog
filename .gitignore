@@ -1,0 +1,12 @@
+# Bỏ qua file hệ thống
+.DS_Store
+node_modules/
+dist/
+
+# Bỏ qua file Python/Django
+__pycache__/
+*.py[cod]
+venv/
+.env
+db.sqlite3
+/backend/media/  # Nếu không muốn up ảnh test lên git
